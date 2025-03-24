@@ -98,9 +98,15 @@ const HomePage = () => {
         <p className="mt-4 text-xl lg:text-2xl max-w-2xl drop-shadow-md">
         Exploring Hindu Academia, Narratives, and Heritage
         </p>
-        <button className="mt-6 px-6 py-3 bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-lg shadow-lg transition duration-300">
-          Contact Us
-        </button>
+        <a
+  href="https://docs.google.com/forms/d/10I1bnoUNC2P-pRlfEw-91yPCA7vK6uhOs2-hY6edVJw/edit"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <button className="mt-6 px-6 py-3 bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-lg shadow-lg transition duration-300">
+    Contact Us
+  </button>
+</a>
       </div>
 
       {/* Carousel Indicators - Increased size */}
