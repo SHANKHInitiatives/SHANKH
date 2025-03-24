@@ -108,31 +108,41 @@ const ProgramsPage = () => {
   const pastEvents = [
     {
       id: 1,
-      title: "Symposium on Hindu Cosmology and Modern Physics",
-      date: "February 10-12, 2025",
-      location: "Princeton, NJ",
+      title: "SOCIETY FOR HINDU ACADEMICS, NARRATIUE (DE) CONSTRUCTION, KNOWLEDGE & HERITAGE",
+      date: "October 19, 2024",
+      location: "Pryagraj, UP",
       description: "A groundbreaking symposium that explored parallels between concepts in Hindu cosmology and contemporary theoretical physics.",
-      image: "/api/placeholder/400/240",
+      image: "/event1.jpeg",
       type: "Symposium",
       recordings: "#"
     },
     {
       id: 2,
-      title: "Heritage Walk: Sacred Geography of Ancient Hindu Temples",
-      date: "January 25, 2025",
-      location: "Virtual Tour",
+      title: "Culture in Transition : The Question of Bhartiyata",
+      date: "November 30, 2024",
+      location: "Pryagraj, UP",
       description: "A virtual exploration of the architectural and astronomical principles embodied in the design and location of major Hindu temples.",
-      image: "/api/placeholder/400/240",
+      image: "/event2.jpeg",
       type: "Virtual Tour",
       recordings: "#"
     },
     {
       id: 3,
-      title: "Workshop: Manuscript Preservation and Digital Archiving",
-      date: "December 8-9, 2024",
-      location: "New York, NY",
+      title: "Samajik Samarsata",
+      date: "December 23, 2024",
+      location: "Pryagraj, UP",
       description: "A hands-on workshop on techniques for preserving ancient manuscripts and creating accessible digital archives.",
-      image: "/api/placeholder/400/240",
+      image: "/event3.jpeg",
+      type: "Workshop",
+      recordings: "#"
+    },
+    {
+      id: 4,
+      title: "Culture Kumbh",
+      date: "February 05-06, 2025",
+      location: "Pryagraj, UP",
+      description: "A hands-on workshop on techniques for preserving ancient manuscripts and creating accessible digital archives.",
+      image: "/event4.jpeg",
       type: "Workshop",
       recordings: "#"
     }
@@ -486,6 +496,18 @@ const ProgramsPage = () => {
           {/* Event Tabs */}
           <div className="mb-10">
             <div className="border-b border-gray-700 flex">
+            <button
+                className={`py-3 px-6 font-medium relative ${activeTab === 'past' ? 'text-orange-500' : 'text-gray-400 hover:text-gray-300'}`}
+                onClick={() => setActiveTab('past')}
+              >
+                Past Events
+                {activeTab === 'past' && (
+                  <motion.div 
+                    className="absolute bottom-0 left-0 h-1 bg-orange-500 w-full" 
+                    layoutId="activeTab"
+                  />
+                )}
+              </button>
               <button
                 className={`py-3 px-6 font-medium relative ${activeTab === 'upcoming' ? 'text-orange-500' : 'text-gray-400 hover:text-gray-300'}`}
                 onClick={() => setActiveTab('upcoming')}
@@ -498,18 +520,7 @@ const ProgramsPage = () => {
                   />
                 )}
               </button>
-              <button
-                className={`py-3 px-6 font-medium relative ${activeTab === 'past' ? 'text-orange-500' : 'text-gray-400 hover:text-gray-300'}`}
-                onClick={() => setActiveTab('past')}
-              >
-                Past Events
-                {activeTab === 'past' && (
-                  <motion.div 
-                    className="absolute bottom-0 left-0 h-1 bg-orange-500 w-full" 
-                    layoutId="activeTab"
-                  />
-                )}
-              </button>
+              
             </div>
           </div>
           
@@ -529,7 +540,7 @@ const ProgramsPage = () => {
                 whileHover={{ y: -5, borderColor: 'rgba(249, 115, 22, 0.3)' }}
                 transition={{ duration: 0.3 }}
               >
-                <div className="relative h-48 overflow-hidden">
+                <div className="relative  overflow-hidden">
                   <img 
                     src={event.image} 
                     alt={event.title} 

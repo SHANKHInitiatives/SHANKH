@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import AboutPage from './pages/AboutPage.jsx'
 import ContactPage from './pages/ContactPage.jsx'
 import ProgramsPage from './pages/ProgramsPage.jsx'
+import GalleryPage from './pages/GalleryPage.jsx'
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
@@ -14,6 +15,7 @@ createRoot(document.getElementById('root')).render(
       <Route path="/aboutus" element={<AboutPage />} />
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/programs" element={<ProgramsPage />} />
+      <Route path="/galary" element={<GalleryPage />} />
     </Routes>
   </BrowserRouter>
 )

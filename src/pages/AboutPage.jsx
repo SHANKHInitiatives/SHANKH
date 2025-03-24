@@ -235,7 +235,7 @@ const AboutPage = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-6xl font-bold mb-6 text-orange-200">About SHANKH</h1>
+            <h1 className="text-4xl lg:text-6xl font-bold mb-6 text-orange-200">About SHANKH</h1>
             <div className="w-24 h-1 bg-orange-300 mx-auto mb-8"></div>
             <p className="text-xl max-w-3xl mx-auto">
               Society for Hindu Academics, Narrative (De) Construction, Knowledge, and Heritage
