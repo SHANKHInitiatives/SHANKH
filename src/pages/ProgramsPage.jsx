@@ -75,12 +75,13 @@ const ProgramsPage = () => {
   const upcomingEvents = [
     {
       id: 1,
-      title: "International Conference on Hindu Aesthetics and Modern Art",
-      date: "May 15-17, 2025",
-      location: "Virtual & Boston, MA",
-      description: "A three-day conference bringing together artists, scholars, and philosophers to explore the influence of Hindu aesthetic theories on contemporary artistic expression.",
-      image: "/api/placeholder/400/240",
-      type: "Conference",
+      title: "National Seminar",
+      date: "27 & 28 March 2025",
+      time: "6:00 PM - 10:00 PM",
+      location: "Ishwar Topa Building, Senate House Campus, University of Allahabad, Prayagraj",
+      description: "Rivers of India: History, Culture and Challenges towards Conservation and Solution",
+      image: "/eventnew.jpeg",
+      type: "Submit",
       registration: "#"
     },
     {

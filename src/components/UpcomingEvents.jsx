@@ -6,12 +6,12 @@ const UpcomingEvents = () => {
   const events = [
     {
       id: 1,
-      title: "Diwali Celebration",
-      date: "November 12, 2025",
+      title: "National Seminar",
+      date: "27 & 28 March 2025",
       time: "6:00 PM - 10:00 PM",
-      location: "Community Center Hall",
-      description: "Join us for a beautiful celebration of Diwali with traditional lamps, rangoli, music, and authentic Indian cuisine.",
-      image: "https://w0.peakpx.com/wallpaper/900/574/HD-wallpaper-god-ganesh-at-diwali-festival.jpg"
+      location: "Ishwar Topa Building, Senate House Campus, University of Allahabad, Prayagraj",
+      description: "Rivers of India: History, Culture and Challenges towards Conservation and Solution",
+      image: "/eventnew.jpeg"
     },
     {
       id: 2,

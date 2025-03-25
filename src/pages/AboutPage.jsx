@@ -31,121 +31,90 @@ const AboutPage = () => {
   const foundingMembers = [
     {
       id: 1,
-      name: "Er. Alok K. Singh",
+      name: "Mr. Jonathan Reynolds",
       title: "Chairperson",
       image: "https://randomuser.me/api/portraits/men/2.jpg",
-      bio: "Er. Alok K. Singh is a dedicated advocate for Hindu intellectual traditions with extensive experience in developing platforms that bridge ancient wisdom with contemporary challenges.",
-      specialization: "Hindu Philosophy, Cultural Heritage"
+      bio: "Mr. Jonathan Reynolds is a dedicated advocate for intellectual traditions with extensive experience in developing platforms that bridge historical wisdom with contemporary challenges.",
+      specialization: "Philosophy, Cultural Heritage"
     },
     {
       id: 2,
-      name: "Dr. Mrityunjay Rao",
+      name: "Dr. Michael Carter",
       title: "Secretary",
       image: "https://randomuser.me/api/portraits/men/1.jpg",
-      bio: "Dr. Rao has contributed significantly to the documentation and preservation of Hindu knowledge systems. His research focuses on making traditional wisdom accessible to modern audiences.",
-      specialization: "Vedic Studies, Knowledge Preservation"
+      bio: "Dr. Carter has contributed significantly to the documentation and preservation of historical knowledge systems. His research focuses on making traditional wisdom accessible to modern audiences.",
+      specialization: "Ancient Studies, Knowledge Preservation"
     },
     {
       id: 3,
-      name: "Dr. Raghvendra Singh",
+      name: "Dr. Christopher Hayes",
       title: "Vice-chairperson",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      bio: "With a background in both academic research and cultural advocacy, Dr. Singh provides strategic direction to SHANKH's initiatives for preserving Hindu intellectual heritage.",
+      image: "https://randomuser.me/api/portraits/men/3.jpg",
+      bio: "With a background in both academic research and cultural advocacy, Dr. Hayes provides strategic direction to initiatives for preserving intellectual heritage.",
       specialization: "Cultural Research, Strategic Planning"
     },
     {
       id: 4,
-      name: "Mr. Abhinav Mishra",
+      name: "Mr. Daniel Foster",
       title: "Joint-secretary",
       image: "https://randomuser.me/api/portraits/men/5.jpg",
-      bio: "Mr. Mishra brings extensive experience in community engagement and program development, helping SHANKH create impactful outreach initiatives across diverse communities.",
+      bio: "Mr. Foster brings extensive experience in community engagement and program development, helping create impactful outreach initiatives across diverse communities.",
       specialization: "Community Outreach, Program Development"
     },
     {
       id: 5,
-      name: "Dr. Udit Kumar",
+      name: "Dr. Benjamin Clark",
       title: "Member",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      bio: "Dr. Kumar's research combines traditional Hindu knowledge systems with contemporary scientific approaches, creating innovative frameworks for addressing modern challenges.",
+      image: "https://randomuser.me/api/portraits/men/4.jpg",
+      bio: "Dr. Clark's research combines traditional knowledge systems with contemporary scientific approaches, creating innovative frameworks for addressing modern challenges.",
       specialization: "Interdisciplinary Research, Knowledge Integration"
     },
     {
       id: 6,
-      name: "Dr. Vidhi Singh",
+      name: "Dr. Emily Richardson",
       title: "Member",
       image: "https://randomuser.me/api/portraits/women/4.jpg",
-      bio: "An expert in Hindu textual traditions, Dr. Singh leads initiatives to make ancient texts accessible and relevant to contemporary audiences through innovative educational programs.",
+      bio: "An expert in textual traditions, Dr. Richardson leads initiatives to make ancient texts accessible and relevant to contemporary audiences through innovative educational programs.",
       specialization: "Textual Studies, Educational Innovation"
     },
-    {
-      id: 7,
-      name: "Dr. Kunwar Shekhar",
-      title: "Member",
-      image: "https://randomuser.me/api/portraits/men/6.jpg",
-      bio: "Dr. Shekhar specializes in documenting and preserving traditional knowledge systems, focusing particularly on indigenous practices that offer sustainable solutions to modern problems.",
-      specialization: "Traditional Knowledge Systems, Sustainability"
-    }
+    
   ];
+  
   
   // Current Members Data
   const currentMembers = [
     {
       id: 1,
-      name: "Dr. Priya Nayak",
-      title: "Environmental Initiatives Lead",
-      image: "https://randomuser.me/api/portraits/women/3.jpg",
-      specialization: "Ecological Conservation, Vedic Environmentalism"
+      name: "Er. Alok K. Singh",
+      image: "/alok.jpeg"
     },
     {
       id: 2,
-      name: "Prof. Sunil Mehta",
-      title: "Academic Publications Head",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      specialization: "Hindu Philosophy, Darshana Studies"
+      name: "Dr. Mrityunjay Rao",
+      image: "/mritunijay.jpeg"
     },
     {
       id: 3,
-      name: "Dr. Lakshmi Venkatesh",
-      title: "Youth Programs Coordinator",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      specialization: "Education, Cultural Pedagogy"
+      name: "Dr. Raghvendra Singh",
+      image: "/raghu.jpeg"
     },
     {
       id: 4,
-      name: "Shri Arjun Deshmukh",
-      title: "Arts & Performance Director",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      specialization: "Classical Arts, Performance Traditions"
+      name: "Mr. Abhinav Mishra",
+      image: "/abhi.jpeg"
     },
     {
       id: 5,
-      name: "Dr. Harish Iyer",
-      title: "Technology & Innovation Head",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      specialization: "Digital Archives, Knowledge Preservation"
+      name: "Dr. Udit Kumar",
+      image: "/udit.jpeg"
     },
     {
       id: 6,
-      name: "Ms. Sunita Patel",
-      title: "International Relations Coordinator",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      specialization: "Cross-Cultural Exchange, Diaspora Relations"
-    },
-    {
-      id: 7,
-      name: "Prof. Ramesh Kumar",
-      title: "Historical Research Lead",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      specialization: "Medieval Hindu History, Archaeological Studies"
-    },
-    {
-      id: 8,
-      name: "Dr. Sheela Gopal",
-      title: "Women's Studies Director",
-      image: "https://randomuser.me/api/portraits/men/1.jpg",
-      specialization: "Women in Hindu Traditions, Gender Studies"
+      name: "Dr. Kunwar Shekhar",
+      image: "/kanu.jpeg"
     }
   ];
+  
   
   // Testimonials Data
   const testimonials = [
@@ -420,7 +389,7 @@ const AboutPage = () => {
           className="mb-16"
         >
           <motion.div variants={itemVariants} className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-orange-800 mb-4">Our Team</h2>
+            <h2 className="text-3xl font-bold text-orange-800 mb-4">Core Team Members</h2>
             <div className="w-24 h-1 bg-orange-500 mx-auto mb-6"></div>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
               SHANKH is powered by dedicated academics, researchers, and cultural advocates who bring diverse 

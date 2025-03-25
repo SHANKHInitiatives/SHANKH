@@ -6,7 +6,7 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 w-full bg-gradient-to-r from-orange-500 to-orange-700 shadow-lg z-50">
+    <nav className="fixed top-0 left-0 w-full bg-gradient-to-r from-orange-300 to-orange-500 shadow-lg z-50">
       <div className="container mx-auto px-6 py-3 flex justify-between items-center">
         {/* Logo Section */}
         <a href="/" className="flex items-center space-x-3">
@@ -17,12 +17,12 @@ const Navbar = () => {
         </a>
         
         {/* Sanskrit Motto */}
-        <div className="text-white font-semibold text-xl">
-          धर्मो रक्षति रक्षितः
+        <div className="text-black font-semibold text-xl lg:text-2xl">
+         Shankh Inititatives
         </div>
         
         {/* Desktop Navigation */}
-        <ul className="hidden md:flex space-x-8 text-white font-medium text-lg">
+        <ul className="hidden md:flex space-x-8 text-black font-medium text-lg">
           <li>
             <Link to="/" className="hover:text-gray-300 transition">Home</Link>
           </li>
