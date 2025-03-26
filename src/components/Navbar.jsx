@@ -18,7 +18,7 @@ const Navbar = () => {
         
         {/* Sanskrit Motto */}
         <div className="text-black font-semibold text-xl lg:text-2xl">
-         Shankh Inititatives
+        SHANKH Initiatives
         </div>
         
         {/* Desktop Navigation */}

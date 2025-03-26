@@ -109,7 +109,7 @@ const ProgramsPage = () => {
   const pastEvents = [
     {
       id: 1,
-      title: "SOCIETY FOR HINDU ACADEMICS, NARRATIUE (DE) CONSTRUCTION, KNOWLEDGE & HERITAGE",
+      title: "Society for Hindu Academics, Narrative (De)Construction, Knowledge and Heritage. ",
       date: "October 19, 2024",
       location: "Pryagraj, UP",
       description: "A groundbreaking symposium that explored parallels between concepts in Hindu cosmology and contemporary theoretical physics.",

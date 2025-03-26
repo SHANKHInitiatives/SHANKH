@@ -75,7 +75,7 @@ const Footer = () => {
                 </svg>
               </motion.a>
               <motion.a 
-                href="#" 
+                href="https://www.instagram.com/shankh.org_/" 
                 whileHover={{ scale: 1.2, y: -3 }}
                 className="text-orange-200 hover:text-white transition-colors"
               >
@@ -189,7 +189,7 @@ const Footer = () => {
       <div className="bg-orange-950 py-4">
         <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-orange-300 text-sm">
           <div className="mb-2 md:mb-0">
-            &copy; {currentYear} SHANKH.org - Society for Hindu Academics, Narrative (De) Construction, Knowledge, and Heritage
+            &copy; {currentYear} SHANKH.org - Society for Hindu Academics, Narrative (De)Construction, Knowledge and Heritage. 
           </div>
           <div className="flex space-x-4">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

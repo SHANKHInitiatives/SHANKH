@@ -15,60 +15,57 @@ const PublicationSection = () => {
   const publications = [
     {
       id: 1,
-      title: 'The Essence of Bhagavad Gita',
-      author: 'Dr. Rani Sharma',
-      description: 'An insightful exploration of the timeless wisdom contained in the Bhagavad Gita and its relevance in modern life.',
+      title: 'India , That Is Bharat',
+     
       category: 'books',
       coverImage: 'https://i.pinimg.com/736x/40/21/da/4021da9d8383e3d9d2b70330de87c28e.jpg',
-      date: 'February 15, 2025'
+      date: 'February 15, 2025',
+      pdfLink: '/book1.pdf'
     },
     {
       id: 2,
-      title: 'Understanding Hindu Festivals',
-      author: 'Vikram Patel',
-      description: 'A comprehensive guide to the cultural and spiritual significance of major Hindu festivals celebrated worldwide.',
+      title: 'Future Bharat',
+     
       category: 'books',
       coverImage: 'https://i.pinimg.com/736x/40/21/da/4021da9d8383e3d9d2b70330de87c28e.jpg',
-      date: 'January 10, 2025'
+      date: 'January 10, 2025',
+      pdfLink: '/book2.pdf'
     },
     {
       id: 3,
-      title: 'The Symbolism of Hindu Deities',
-      author: 'Anjali Desai, Ph.D.',
-      description: 'Exploring the profound symbolism behind various Hindu deities and their significance in spiritual practice.',
-      category: 'articles',
+      title: 'Idea of Bharat',
+     
+      category: 'books',
       coverImage: 'https://i.pinimg.com/736x/40/21/da/4021da9d8383e3d9d2b70330de87c28e.jpg',
-      date: 'March 5, 2025'
+      date: 'March 5, 2025',
+      pdfLink: '/book3.pdf'
     },
     {
       id: 4,
-      title: 'Meditation Techniques in Hinduism',
-      author: 'Raj Mehta',
-      description: 'An in-depth analysis of various meditation techniques rooted in Hindu traditions and their benefits.',
-      category: 'research',
+      title: 'Bhagwat Gita',
+      
+      category: 'books',
       coverImage: 'https://i.pinimg.com/736x/40/21/da/4021da9d8383e3d9d2b70330de87c28e.jpg',
-      date: 'February 28, 2025'
+      date: 'February 28, 2025',
+      pdfLink: '/book4.pdf'
     },
     {
       id: 5,
-      title: 'Contemporary Hindu Spirituality',
-      author: 'Sadhguru Press',
-      description: 'A quarterly magazine exploring modern applications of Hindu philosophy and spirituality.',
-      category: 'magazines',
+      title: 'Bharat Vibhajan',
+
+      category: 'books',
       coverImage: 'https://i.pinimg.com/736x/40/21/da/4021da9d8383e3d9d2b70330de87c28e.jpg',
-      date: 'March 1, 2025'
+      date: 'March 1, 2025',
+      pdfLink: '/book5.pdf'
     },
-    {
-      id: 6,
-      title: 'Sacred Geometry in Hindu Temples',
-      author: 'Prof. Arjun Nair',
-      description: 'Research on the mathematical principles and sacred geometry used in Hindu temple architecture.',
-      category: 'research',
-      coverImage: 'https://i.pinimg.com/736x/40/21/da/4021da9d8383e3d9d2b70330de87c28e.jpg',
-      date: 'January 22, 2025'
-    }
+   
   ];
   
+  const handleReadMore = (pdfLink) => {
+    // Open PDF in a new tab
+    window.open(pdfLink, '_blank');
+  };
+
   const filteredPublications = activeCategory === 'all' 
     ? publications 
     : publications.filter(pub => pub.category === activeCategory);
@@ -141,13 +138,16 @@ const PublicationSection = () => {
                 <p className="text-gray-600 mb-4">{publication.description}</p>
                 <div className="flex justify-between items-center">
                   <span className="text-sm text-orange-700">{publication.date}</span>
-                  <motion.button
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                    className="bg-orange-100 hover:bg-orange-200 text-orange-700 px-4 py-2 rounded font-medium"
-                  >
-                    Read More
-                  </motion.button>
+                  {publication.pdfLink && (
+                    <motion.button
+                      onClick={() => handleReadMore(publication.pdfLink)}
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                      className="bg-orange-100 hover:bg-orange-200 text-orange-700 px-4 py-2 rounded font-medium"
+                    >
+                      Read More
+                    </motion.button>
+                  )}
                 </div>
               </div>
             </motion.div>

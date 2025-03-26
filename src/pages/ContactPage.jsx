@@ -57,7 +57,7 @@ const ContactPage = () => {
               {...fadeIn}
               transition={{ duration: 0.8, delay: 0.2 }}
             >
-              Society for Hindu Academics, Narrative (De)Construction, Knowledge, and Heritage
+              Society for Hindu Academics, Narrative (De)Construction, Knowledge and Heritage. 
             </motion.p>
             <motion.div 
               className="h-1 w-24 bg-orange-500 mt-6"

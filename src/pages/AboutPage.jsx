@@ -207,7 +207,7 @@ const AboutPage = () => {
             <h1 className="text-4xl lg:text-6xl font-bold mb-6 text-orange-200">About SHANKH</h1>
             <div className="w-24 h-1 bg-orange-300 mx-auto mb-8"></div>
             <p className="text-xl max-w-3xl mx-auto">
-              Society for Hindu Academics, Narrative (De) Construction, Knowledge, and Heritage
+            Society for Hindu Academics, Narrative (De)Construction, Knowledge and Heritage. 
             </p>
           </motion.div>
         </div>
@@ -398,24 +398,26 @@ const AboutPage = () => {
           </motion.div>
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-            {currentMembers.map((member) => (
-              <motion.div
-                key={member.id}
-                variants={itemVariants}
-                whileHover={{ y: -5 }}
-                className="bg-white rounded-lg shadow p-4 text-center"
-              >
-                <img 
-                  src={member.image} 
-                  alt={member.name} 
-                  className="w-24 h-24 rounded-full object-cover mx-auto mb-4 border-2 border-orange-400"
-                />
-                <h3 className="text-lg font-bold text-orange-800">{member.name}</h3>
-                <p className="text-orange-600 mb-2">{member.title}</p>
-                <p className="text-sm text-gray-600">{member.specialization}</p>
-              </motion.div>
-            ))}
-          </div>
+  {currentMembers.map((member) => (
+    <motion.div
+      key={member.id}
+      variants={itemVariants}
+      whileHover={{ y: -5 }}
+      className="bg-white rounded-xl shadow-lg p-6 text-center border border-gray-300"
+    >
+      <div className="relative mx-auto mb-4 w-36 h-36 rounded-full border-4 border-orange-500 shadow-lg">
+        <img 
+          src={member.image} 
+          alt={member.name} 
+          className="w-full h-full rounded-full object-cover"
+        />
+      </div>
+      <h3 className="text-lg font-bold text-orange-800">{member.name}</h3>
+      <p className="text-sm text-gray-600">{member.title}</p>
+    </motion.div>
+  ))}
+</div>
+
         </motion.section>
         
         {/* Testimonials Section */}
