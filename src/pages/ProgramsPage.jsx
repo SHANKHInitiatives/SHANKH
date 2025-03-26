@@ -84,26 +84,7 @@ const ProgramsPage = () => {
       type: "Submit",
       registration: "#"
     },
-    {
-      id: 2,
-      title: "Workshop: Sanskrit Poetics and Literary Theory",
-      date: "April 3, 2025",
-      location: "Cambridge, MA",
-      description: "An intensive workshop on the principles of Sanskrit poetics (Kavyashastra) and their applications in literary criticism.",
-      image: "/api/placeholder/400/240",
-      type: "Workshop",
-      registration: "#"
-    },
-    {
-      id: 3,
-      title: "Webinar Series: Understanding Dharmashastra in Contemporary Context",
-      date: "Weekly from March 20, 2025",
-      location: "Online",
-      description: "A six-part webinar series examining how the principles of Dharmashastra can inform modern approaches to ethics, law, and social responsibility.",
-      image: "/api/placeholder/400/240",
-      type: "Webinar",
-      registration: "#"
-    }
+   
   ];
   
   const pastEvents = [
